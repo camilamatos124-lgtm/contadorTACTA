@@ -45,6 +45,9 @@ Durante os testes em tempo real no aplicativo Android (`tactaContador`), foram o
 ## Estrutura do Repositório
 
 ```text
-├── app_android/          # Código-fonte Kotlin do app Android e modelo best.tflite
-├── treinamento_yolo/     # Notebook Colab (.ipynb) de treino/exportação e gráficos de métricas
-└── resultados/           # Capturas de tela do aplicativo em execução no celular
+├── app_android/              # Código-fonte Kotlin do app Android e modelo best.tflite
+├── dataset/                  # Imagens anotadas (train, valid, test) e arquivo data.yaml
+├── treinamento_yolo/         # Notebook Colab (.ipynb) de treino/exportação e gráficos de métricas
+└── resultados/
+    ├── testes_dataset/       # Imagens do conjunto de teste e predições da validação
+    └── testes_android/       # Capturas de tela do aplicativo em execução no celular
