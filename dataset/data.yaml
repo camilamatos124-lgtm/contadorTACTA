@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['ponto_aamarelo', 'ponto_azul', 'ponto_rosa', 'ponto_roxo', 'ponto_verde', 'ponto_vermelho']
+
+roboflow:
+  workspace: camilas-workspace-sknfl
+  project: contagem_tacta
+  version: 3
+  license: Public Domain
+  url: https://universe.roboflow.com/camilas-workspace-sknfl/contagem_tacta/dataset/3
